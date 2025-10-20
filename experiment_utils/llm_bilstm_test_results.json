@@ -1,0 +1,1864 @@
+[
+  {
+    "url": "https://port-firstnationalandtrust.web.app/",
+    "rule_score": 3,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.02)"
+    ],
+    "host": "port-firstnationalandtrust.web.app",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL mimics a legitimate brand with the use of hyphens and has high entropy, indicating potential malicious intent. The BiLSTM model also predicts it as phishing with high confidence."
+    }
+  },
+  {
+    "url": "https://www.chebo.net.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.016631964594125748,
+    "reasons": [],
+    "host": "www.chebo.net.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which is a positive indicator for security. Additionally, the BiLSTM prediction suggests a low probability of phishing (0.02), indicating that it is likely a legitimate site."
+    }
+  },
+  {
+    "url": "https://rtyywweyt.weebly.com/",
+    "rule_score": 0,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.999879777431488,
+    "reasons": [],
+    "host": "rtyywweyt.weebly.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a subdomain of Weebly, which is a legitimate website builder, but the random string in the subdomain suggests it may be a fraudulent site created to deceive users. The high probability from the BiLSTM model further supports the phishing potential."
+    }
+  },
+  {
+    "url": "https://pub-4525eefde2ba4fc7beb9340e26fd9fc3.r2.dev/index.html",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.62)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pub-4525eefde2ba4fc7beb9340e26fd9fc3.r2.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy, mimics a brand with hyphens, and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://cazino-v.online",
+    "rule_score": 2,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.5452754497528076,
+    "reasons": [
+      "Domain mimics brand with hyphens"
+    ],
+    "host": "cazino-v.online",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The domain 'cazino-v.online' mimics a legitimate brand with the use of a hyphen, which is a common tactic in phishing attempts. Additionally, the BiLSTM prediction indicates a moderate probability of phishing."
+    }
+  },
+  {
+    "url": "https://resume.io/r/kvBfZ8TP7",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999987483024597,
+    "reasons": [
+      "High URL entropy (4.31)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "resume.io",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://rakutenbxhoyj.com%E2%88%95vmzflwnlt@pcsmxx.cn/4O6oZt/payment/piqO8duKwiL04A/RQRJeK0/payment/ymlOCf/coupons/FMoMcls/subscription/VCZAqW0b2dn6I?user_agent=Ng11P0URx7&amp;page=eci8&amp;token=xkwCsex7blFNqiUw&amp;locale=ja-JP&amp;product=W0vk3NhX&amp;device=mobile",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.7308627367019653,
+    "reasons": [
+      "High URL entropy (5.57)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pcsmxx.cn",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "http://allegrolokalnie.pl-kategorie93844729653.com",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.50)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "allegrolokalnie.pl-kategorie93844729653.com",
+    "scheme": "http",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL mimics a legitimate brand with hyphens, has high entropy, and is listed in a phishing blacklist, indicating a high likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://www.audiogalaxy.com",
+    "rule_score": 1,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.01719014160335064,
+    "reasons": [
+      "High URL entropy (4.11)"
+    ],
+    "host": "www.audiogalaxy.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "Despite the high URL entropy, the BiLSTM prediction indicates a very low probability of phishing (0.02), suggesting that the URL is likely legitimate."
+    }
+  },
+  {
+    "url": "https://waeconline.org.ng",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.027284536510705948,
+    "reasons": [],
+    "host": "waeconline.org.ng",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain 'waeconline.org.ng' appears to be associated with the West African Examinations Council, suggesting it is legitimate. The low phishing probability from the BiLSTM model further supports this assessment."
+    }
+  },
+  {
+    "url": "https://q-r.to/bfFZZy",
+    "rule_score": 7,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "q-r.to",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is associated with a domain that mimics a brand using hyphens and is listed in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://nya.one",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.028836548328399658,
+    "reasons": [],
+    "host": "nya.one",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. Additionally, the domain 'nya.one' does not exhibit common phishing characteristics such as misspellings or suspicious subdomains. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://www.dropbox.com/scl/fi/jx5e9fsw93s1r2a7h2x4s/Your-Latest-Bill-Is-Ready.paper?rlkey=hjyjgvgdockqrw60ympb07qte&st=mfg3aon9&dl=0",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.7960436940193176,
+    "reasons": [
+      "High URL entropy (5.25)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "www.dropbox.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing. Additionally, the content suggests a potential scam related to billing."
+    }
+  },
+  {
+    "url": "https://q-r.to/bfXL1Z",
+    "rule_score": 7,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "q-r.to",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has a suspicious domain that mimics a brand with hyphens and is listed in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://ar.pagamentoseihostarital.sbs/index.html",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.03)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "ar.pagamentoseihostarital.sbs",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing site."
+    }
+  },
+  {
+    "url": "https://bit.ly/4eb2HIZ",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999842643737793,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is shortened using bit.ly and is found in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "http://www.szciem.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.013938005082309246,
+    "reasons": [],
+    "host": "www.szciem.cn",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses 'http' instead of 'https', indicating a lack of secure encryption. Additionally, the domain 'szciem.cn' may not be widely recognized, raising suspicion about its legitimacy."
+    }
+  },
+  {
+    "url": "http://picqer.net",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.08195202797651291,
+    "reasons": [],
+    "host": "picqer.net",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses a legitimate domain (picqer.net) and has a low phishing probability according to the BiLSTM prediction. However, it is important to note that it uses HTTP instead of HTTPS, which could be a security concern."
+    }
+  },
+  {
+    "url": "https://go.ly/W3qGZ",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "go.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is blacklisted in PhishTank, indicating a high likelihood of phishing activity."
+    }
+  },
+  {
+    "url": "http://www.san-andreas.net",
+    "rule_score": 2,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.017823293805122375,
+    "reasons": [
+      "Domain mimics brand with hyphens"
+    ],
+    "host": "www.san-andreas.net",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The domain 'san-andreas.net' uses a hyphen, which is a common tactic in phishing to mimic legitimate brands. Additionally, the use of 'http' instead of 'https' raises security concerns."
+    }
+  },
+  {
+    "url": "https://www.dubrovnik.com",
+    "rule_score": 1,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015352591872215271,
+    "reasons": [
+      "High URL entropy (4.13)"
+    ],
+    "host": "www.dubrovnik.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL has a low phishing probability from the BiLSTM prediction (0.02) and while it has high entropy, the overall indicators suggest it is legitimate."
+    }
+  },
+  {
+    "url": "https://www.booktix.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.01470026932656765,
+    "reasons": [],
+    "host": "www.booktix.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain 'booktix.com' appears to be legitimate and associated with ticketing services. The low phishing prediction probability further supports its legitimacy."
+    }
+  },
+  {
+    "url": "http://www.1xbet-jdo.top",
+    "rule_score": 2,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.0183371901512146,
+    "reasons": [
+      "Domain mimics brand with hyphens"
+    ],
+    "host": "www.1xbet-jdo.top",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The domain '1xbet-jdo.top' mimics a well-known brand by adding hyphens, which is a common tactic used in phishing attempts. Additionally, the use of 'http' instead of 'https' raises security concerns."
+    }
+  },
+  {
+    "url": "https://www.nextmart.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.01446029543876648,
+    "reasons": [],
+    "host": "www.nextmart.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. Additionally, the domain 'nextmart.cn' does not exhibit common phishing characteristics such as misspellings or suspicious subdomains. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://reload-page-100055445645.firebaseapp.com/",
+    "rule_score": 3,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.43)"
+    ],
+    "host": "reload-page-100055445645.firebaseapp.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits characteristics of phishing, including a domain that mimics a legitimate brand with hyphens and high URL entropy, indicating potential obfuscation."
+    }
+  },
+  {
+    "url": "https://connect-captcha.pages.dev/?iduser=TkRnME9RPT0=&G2=AnvBE",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.87)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "connect-captcha.pages.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits characteristics commonly associated with phishing, including a domain that mimics a legitimate brand with hyphens, high URL entropy, and it is listed in the PhishTank blacklist. Additionally, the BiLSTM model predicts a high probability of phishing."
+    }
+  },
+  {
+    "url": "https://www.openpolytechnic.ac.nz",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.027487052604556084,
+    "reasons": [],
+    "host": "www.openpolytechnic.ac.nz",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL belongs to a legitimate educational institution (Open Polytechnic of New Zealand) and uses HTTPS, which indicates a secure connection. The BiLSTM prediction also supports its legitimacy with a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://bit.ly/43eY3ar",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is shortened and found in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://bit.ly/3A7SEFm",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9989957213401794,
+    "reasons": [
+      "High URL entropy (4.03)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "http://softpaz.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.05802245810627937,
+    "reasons": [],
+    "host": "softpaz.com",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses HTTP instead of HTTPS, which is less secure. Additionally, the domain 'softpaz.com' does not appear to be widely recognized, raising suspicion about its legitimacy."
+    }
+  },
+  {
+    "url": "http://www.tqjlw.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.012828965671360493,
+    "reasons": [],
+    "host": "www.tqjlw.cn",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a non-standard domain (.cn) and is served over HTTP, which is less secure. Additionally, the low probability score from the BiLSTM model suggests a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://www.teledynamics.com",
+    "rule_score": 1,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.017843658104538918,
+    "reasons": [
+      "High URL entropy (4.04)"
+    ],
+    "host": "www.teledynamics.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL has a low phishing probability according to the BiLSTM prediction (0.02), indicating it is likely legitimate despite the high URL entropy."
+    }
+  },
+  {
+    "url": "http://flickfocus.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.05823386833071709,
+    "reasons": [],
+    "host": "flickfocus.com",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses a standard domain and does not exhibit common phishing characteristics. The BiLSTM prediction indicates a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://bit.ly/4d7wWQD",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.03)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://websecure.systeme.io/webbs",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "websecure.systeme.io",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is listed in the PhishTank blacklist, indicating it has been reported as a phishing site. Additionally, the high probability from the BiLSTM prediction further supports the likelihood of it being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://www.justworldporn.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.01886562444269657,
+    "reasons": [],
+    "host": "www.justworldporn.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL contains 'porn' in its domain, which is often associated with adult content sites that can be used for phishing. Additionally, the low probability score from the BiLSTM model suggests a higher risk of illegitimacy."
+    }
+  },
+  {
+    "url": "https://www.gacetinmadrid.com",
+    "rule_score": 1,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.018762115389108658,
+    "reasons": [
+      "High URL entropy (4.05)"
+    ],
+    "host": "www.gacetinmadrid.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL has a low phishing probability from the BiLSTM prediction (0.02) and while it has high URL entropy, the overall indicators suggest it is a legitimate site."
+    }
+  },
+  {
+    "url": "http://app.mit.edu/help9995/search",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.003298610681667924,
+    "reasons": [],
+    "host": "app.mit.edu",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses HTTP instead of HTTPS, which is less secure. Additionally, the path 'help9995/search' appears suspicious and does not align with typical MIT subdomains, raising concerns about its legitimacy."
+    }
+  },
+  {
+    "url": "https://cvm3.se",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.08783572167158127,
+    "reasons": [],
+    "host": "cvm3.se",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. The domain 'cvm3.se' does not exhibit common phishing characteristics such as misspellings or suspicious subdomains. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://derios.page.link/qL6j",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.28)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "derios.page.link",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://qrco.de/bfGaUX",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999635219573975,
+    "reasons": [
+      "High URL entropy (4.15)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "qrco.de",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://q-r.to/bfU5zg",
+    "rule_score": 7,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9821028113365173,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "q-r.to",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is associated with a domain that mimics a brand using hyphens and is listed in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://hfbyuq.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.03459322452545166,
+    "reasons": [],
+    "host": "hfbyuq.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (hfbyuq.cn) which is not widely recognized and has a low trust score. Additionally, the BiLSTM prediction indicates a very low probability of being legitimate (0.03), suggesting a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://forms.office.com/r/VREzeTavBR",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.30)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "forms.office.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://www.notionsmarketing.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.021187862381339073,
+    "reasons": [],
+    "host": "www.notionsmarketing.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://site-yni2r6so2.godaddysites.com/",
+    "rule_score": 3,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9741768836975098,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.16)"
+    ],
+    "host": "site-yni2r6so2.godaddysites.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits characteristics typical of phishing attempts, including a high entropy score and a domain that mimics a legitimate brand with hyphens, raising suspicion."
+    }
+  },
+  {
+    "url": "https://sites.google.com/view/primetvactivationcode/prime",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.05)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "sites.google.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://ipfs.best-practice.se/ipfs/bafybeieqjbfglnuiidkzqb5ivcdvpc6ksg3eb4sztxcdofg6lfw3gzk4p4",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.71)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "ipfs.best-practice.se",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits characteristics commonly associated with phishing, including a domain that mimics a legitimate brand with hyphens, high URL entropy, and it is listed in the PhishTank blacklist. Additionally, the BiLSTM model predicts a high probability of phishing."
+    }
+  },
+  {
+    "url": "https://behosted.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.024352634325623512,
+    "reasons": [],
+    "host": "behosted.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain 'behosted.com' appears to be legitimate without any suspicious alterations or common phishing indicators."
+    }
+  },
+  {
+    "url": "https://linktr.ee/attnews11",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9998745918273926,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "linktr.ee",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://bit.ly/3B7fX2L",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.03)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://pub-5fe128b80bb74fb5bed9b6f57f31e6b8.r2.dev/newcpanel-aa5cc43015815732a4d38f73eec6434e3e5cc43015815732a4d38f73eec6434e3e5cc432234015815732a4d38f73eec6434e3e5cc43015815732a4d38f73eec6434e3e5cc43015815732a4d38f73eec6434e3ssww333.htm",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9288586974143982,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.28)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pub-5fe128b80bb74fb5bed9b6f57f31e6b8.r2.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy, mimics a legitimate brand, and is listed in a phishing blacklist, indicating a strong likelihood of phishing intent."
+    }
+  },
+  {
+    "url": "https://bit.ly/3BIZUbZ",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999998807907104,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is associated with a known phishing blacklist and has a high probability of being phishing based on the BiLSTM prediction."
+    }
+  },
+  {
+    "url": "https://us1.campaign-archive.com/?u=52baddb362169ef89c7718fbd&id=d7b210b52e",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.89)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "us1.campaign-archive.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy, is listed in a phishing blacklist, and the domain structure raises concerns about brand impersonation."
+    }
+  },
+  {
+    "url": "https://hi0955.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.039465535432100296,
+    "reasons": [],
+    "host": "hi0955.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL 'hi0955.com' has a suspicious structure and low trustworthiness, indicated by the BiLSTM prediction probability of 0.04, suggesting a high likelihood of being a phishing site."
+    }
+  },
+  {
+    "url": "https://www.villy.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.012549959123134613,
+    "reasons": [],
+    "host": "www.villy.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://minutovip.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.059497784823179245,
+    "reasons": [],
+    "host": "minutovip.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. Additionally, the BiLSTM prediction suggests a low probability of phishing (0.06), indicating it is likely legitimate."
+    }
+  },
+  {
+    "url": "https://magic.ly/mailsupport12",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9973472356796265,
+    "reasons": [
+      "High URL entropy (4.10)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "magic.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://pub-60cbaec2a9c9485da795aed2e788ffb9.r2.dev/index.html",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.68)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pub-60cbaec2a9c9485da795aed2e788ffb9.r2.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy, mimics a brand with hyphens, and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://srz.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015898728743195534,
+    "reasons": [],
+    "host": "srz.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain appears to be a legitimate website. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://pub-5e5fcf1435f44096a52e452fb25e644a.r2.dev/Retain%20my%20password.html",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.79)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pub-5e5fcf1435f44096a52e452fb25e644a.r2.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://www.taen.ru",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.01296989805996418,
+    "reasons": [],
+    "host": "www.taen.ru",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection, and the domain appears to be legitimate. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://www.unilocal.co.uk",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015109610743820667,
+    "reasons": [],
+    "host": "www.unilocal.co.uk",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain appears to be legitimate without any obvious signs of phishing."
+    }
+  },
+  {
+    "url": "https://www.aseopo.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.013799412176012993,
+    "reasons": [],
+    "host": "www.aseopo.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. Additionally, the BiLSTM prediction suggests a very low probability of phishing (0.01), indicating that it is likely a legitimate site."
+    }
+  },
+  {
+    "url": "https://www.mailtase.co.il",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.016358140856027603,
+    "reasons": [],
+    "host": "www.mailtase.co.il",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. Additionally, the BiLSTM prediction suggests a low probability of phishing (0.02), indicating it is likely legitimate."
+    }
+  },
+  {
+    "url": "https://t.co/T8Hx7EfEdQ",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9775009155273438,
+    "reasons": [
+      "High URL entropy (4.02)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "t.co",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://app.cloudflare.com/watch",
+    "rule_score": 1,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.024887431412935257,
+    "reasons": [
+      "High URL entropy (4.01)"
+    ],
+    "host": "app.cloudflare.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL belongs to Cloudflare, a well-known and legitimate service provider. Although the high URL entropy may raise some concerns, the BiLSTM prediction indicates a very low probability of phishing, suggesting that the URL is likely safe."
+    }
+  },
+  {
+    "url": "https://qrco.de/bfKwTo",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9973293542861938,
+    "reasons": [
+      "High URL entropy (4.06)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "qrco.de",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://btinternetcustomersupport123.weebly.com/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.19)"
+    ],
+    "host": "btinternetcustomersupport123.weebly.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://cdcdw.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015014620497822762,
+    "reasons": [],
+    "host": "cdcdw.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (cdcdw.cn) which may be associated with phishing activities, and the low probability score from the BiLSTM model (0.02) indicates a high likelihood of being illegitimate."
+    }
+  },
+  {
+    "url": "https://www.minjiang2020.com",
+    "rule_score": 1,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.013572526164352894,
+    "reasons": [
+      "High URL entropy (4.07)"
+    ],
+    "host": "www.minjiang2020.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy, which often indicates a suspicious or potentially malicious site. Despite a low BiLSTM prediction probability for legitimacy, the high entropy raises concerns about its safety."
+    }
+  },
+  {
+    "url": "https://www.aabb12.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.012273327447474003,
+    "reasons": [],
+    "host": "www.aabb12.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (aabb12.cn) which does not appear to be associated with a well-known entity, and the low probability score from the BiLSTM model (0.01) indicates a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://kzaaa.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.022382443770766258,
+    "reasons": [],
+    "host": "kzaaa.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (kzaaa.cn) which is not widely recognized and has a low BiLSTM prediction probability of being legitimate (0.02), indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://docs.google.com/presentation/d/e/2PACX-1vSZTbmNRC5xSf49J-mlEcfYCbzNPIDsJHXGuwUfGnG0SleE_8KVlCz3Bf9Ng5VEnBRKvlhS5v_9s27-/pub",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (5.57)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "docs.google.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://pub-43322d50f37946a4abafe95ce495016c.r2.dev/index.html",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.971352756023407,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.78)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pub-43322d50f37946a4abafe95ce495016c.r2.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy, mimics a brand with hyphens, and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://www.vastuugroup.fi",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.060944341123104095,
+    "reasons": [],
+    "host": "www.vastuugroup.fi",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection, and the domain appears to be legitimate. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://www.dropbox.com/scl/fi/1x8jmr7tbs06n5j9t5usg/Allied-Esports_HyperX-Arena_0277154323_GG_00111.pdf?dl=0&oref=e&r=ACO8dnHHmtaQNom6UmQbbtMju-gCKYYNYdRhqxEHJITdHTVSf6LpiNmifM6p5Yg03L40hB_SBQXZJN-eW4kr-qc-zEtcAEIkwz3YjLtZ_p2mOcRe7eC6vMPB7L_F9U8KCj2p4dzb_zAHq_hI4VCmPprcTNe-FyjwX5EApxsc3Eeo38ZY0mGB2isMxFaaHPYXSEH-bA3M6AxXqyNyNw04-H1aoYVRTnh5nf1Sfy00PoK8zw&sm=1",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (5.92)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "www.dropbox.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in a phishing blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://bit.ly/3ZxLSls",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999998807907104,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is shortened and found in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://c4545sd.blogspot.com/",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.3733866214752197,
+    "reasons": [],
+    "host": "c4545sd.blogspot.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses a legitimate blogging platform (blogspot.com) and has a secure HTTPS scheme. The low phishing probability from the BiLSTM model further supports its legitimacy."
+    }
+  },
+  {
+    "url": "https://new.express.adobe.com/webpage/91tLzC47rpDAw",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.52)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "new.express.adobe.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://coloradostatefair.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.058122217655181885,
+    "reasons": [],
+    "host": "coloradostatefair.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://rmsbw.com/auth/realms/",
+    "rule_score": 0,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9989200234413147,
+    "reasons": [],
+    "host": "rmsbw.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (rmsbw.com) and the path suggests it may be attempting to mimic a legitimate authentication process, which is common in phishing attempts."
+    }
+  },
+  {
+    "url": "https://www.hullabalook.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.016063116490840912,
+    "reasons": [],
+    "host": "www.hullabalook.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. Additionally, the BiLSTM prediction suggests a low probability of phishing (0.02), indicating it is likely legitimate."
+    }
+  },
+  {
+    "url": "https://www.dutchbulbs.co.uk",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015696031972765923,
+    "reasons": [],
+    "host": "www.dutchbulbs.co.uk",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain appears to be legitimate. The BiLSTM prediction also supports this assessment with a low probability of phishing."
+    }
+  },
+  {
+    "url": "http://wurth.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.02178524062037468,
+    "reasons": [],
+    "host": "wurth.cn",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses a legitimate domain (wurth.cn) associated with a known company, and the low phishing prediction probability (0.02) suggests it is not likely to be a phishing site. However, the use of HTTP instead of HTTPS could be a concern for security."
+    }
+  },
+  {
+    "url": "https://auth-trezoor-io-startt-eng-us.pages.dev/",
+    "rule_score": 2,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens"
+    ],
+    "host": "auth-trezoor-io-startt-eng-us.pages.dev",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL contains a domain that closely mimics a legitimate brand with the addition of hyphens, which is a common tactic used in phishing attempts."
+    }
+  },
+  {
+    "url": "https://bit.ly/3xzdxIS",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999951720237732,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "bit.ly",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is shortened and found in the PhishTank blacklist, indicating a high likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://www.motosaigon.vn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.018309960141777992,
+    "reasons": [],
+    "host": "www.motosaigon.vn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection, and the BiLSTM prediction suggests a low probability of phishing (0.02)."
+    }
+  },
+  {
+    "url": "https://cas-servicedauthentificationd0.godaddysites.com/",
+    "rule_score": 3,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.20)"
+    ],
+    "host": "cas-servicedauthentificationd0.godaddysites.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "LLM Error",
+      "summary": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o-mini in organization org-X2VWwNzxeYJbaaVySIAECDzS on requests per min (RPM): Limit 3, Used 3, Requested 1. Please try again in 20s. Visit https://platform.openai.com/account/rate-limits to learn more. You can increase your rate limit by adding a payment method to your account at https://platform.openai.com/account/billing.', 'type': 'requests', 'param': None, 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "url": "https://www.1xbet-srh.top",
+    "rule_score": 2,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015684064477682114,
+    "reasons": [
+      "Domain mimics brand with hyphens"
+    ],
+    "host": "www.1xbet-srh.top",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The domain '1xbet-srh.top' mimics a well-known brand by adding hyphens, which is a common tactic used in phishing attempts. Additionally, the low probability score from the BiLSTM model suggests it may not be a legitimate site."
+    }
+  },
+  {
+    "url": "https://63656.com.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.05238617956638336,
+    "reasons": [],
+    "host": "63656.com.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection. The domain does not exhibit common phishing characteristics, and the BiLSTM prediction suggests a low probability of being phishing (0.05)."
+    }
+  },
+  {
+    "url": "https://case10044196126928419610.firebaseapp.com/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.34)"
+    ],
+    "host": "case10044196126928419610.firebaseapp.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy, indicating it may be randomly generated, which is common in phishing attempts. Additionally, the BiLSTM model predicts it as phishing with high confidence."
+    }
+  },
+  {
+    "url": "http://www.sxpimykc.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.015221308916807175,
+    "reasons": [],
+    "host": "www.sxpimykc.com",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses HTTP instead of HTTPS, which is less secure. Additionally, the domain name 'sxpimykc.com' appears random and does not resemble a well-known brand, raising suspicion."
+    }
+  },
+  {
+    "url": "https://floridainternationaluniversit.ukit.me/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.04)"
+    ],
+    "host": "floridainternationaluniversit.ukit.me",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and a suspicious domain structure, which suggests it may be attempting to impersonate a legitimate institution. The BiLSTM model also predicts it as phishing with high confidence."
+    }
+  },
+  {
+    "url": "https://new.express.adobe.com/webpage/zgY2ZxnJ4qBPy",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.62)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "new.express.adobe.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of being a phishing attempt."
+    }
+  },
+  {
+    "url": "https://ultrawinnaxelfr.web.app/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.03)"
+    ],
+    "host": "ultrawinnaxelfr.web.app",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is hosted on a subdomain of web.app, which is often used for hosting potentially malicious content. The BiLSTM model predicts it as phishing with high confidence."
+    }
+  },
+  {
+    "url": "https://4em42.com",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.03844205290079117,
+    "reasons": [],
+    "host": "4em42.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has a suspicious structure with a random alphanumeric domain, which is often associated with phishing attempts. Additionally, the low probability score from the BiLSTM model indicates a high likelihood of being illegitimate."
+    }
+  },
+  {
+    "url": "http://zoombazaar.xyz",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.15409959852695465,
+    "reasons": [],
+    "host": "zoombazaar.xyz",
+    "scheme": "http",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (zoombazaar.xyz) and an insecure HTTP scheme, which are common indicators of phishing attempts. The low probability score from the BiLSTM model further supports the likelihood of it being a phishing site."
+    }
+  },
+  {
+    "url": "https://www.cocol88.site/transf=/swissv1",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999971985816956,
+    "reasons": [
+      "High URL entropy (4.08)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "www.cocol88.site",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing intent."
+    }
+  },
+  {
+    "url": "https://noumeabourali00120.web.app/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.24)"
+    ],
+    "host": "noumeabourali00120.web.app",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy and is hosted on a subdomain of web.app, which is often used for temporary or malicious sites. The BiLSTM model predicts it as phishing with high confidence."
+    }
+  },
+  {
+    "url": "https://sites.google.com/view/webkontoweiter/home",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "sites.google.com",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is associated with a known phishing blacklist and has a high probability of being classified as phishing based on the BiLSTM prediction."
+    }
+  },
+  {
+    "url": "https://scr54-mttdx21.web.app/",
+    "rule_score": 3,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.19)"
+    ],
+    "host": "scr54-mttdx21.web.app",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has a high entropy score and the domain structure suggests it may mimic a legitimate brand, indicating a high potential for phishing."
+    }
+  },
+  {
+    "url": "https://choisir-pickup.com/",
+    "rule_score": 2,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.05104486644268036,
+    "reasons": [
+      "Domain mimics brand with hyphens"
+    ],
+    "host": "choisir-pickup.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The domain 'choisir-pickup.com' uses hyphens to mimic a legitimate brand, which is a common tactic in phishing attempts. Despite a low BiLSTM prediction probability, the domain's structure raises red flags."
+    }
+  },
+  {
+    "url": "https://www.p0bxqs.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.01318314764648676,
+    "reasons": [],
+    "host": "www.p0bxqs.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL contains a suspicious domain with a numeric character ('0') replacing a letter ('o'), which is a common tactic used in phishing attempts. Additionally, the domain 'cn' indicates it is registered in China, which may raise further concerns depending on the context of the website."
+    }
+  },
+  {
+    "url": "https://pub-f836507bda584938a06b68be3549f07b.r2.dev/maximusrose.html",
+    "rule_score": 8,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "Domain mimics brand with hyphens",
+      "High URL entropy (4.77)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "pub-f836507bda584938a06b68be3549f07b.r2.dev",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL exhibits high entropy, mimics a brand with hyphens, and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing."
+    }
+  },
+  {
+    "url": "https://heroplcaserin.weebly.com/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9999992847442627,
+    "reasons": [
+      "High URL entropy (4.11)"
+    ],
+    "host": "heroplcaserin.weebly.com",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is hosted on a free website builder, which is often used for phishing. Additionally, the BiLSTM model predicts it as phishing with high confidence."
+    }
+  },
+  {
+    "url": "https://www.wlyey.cn",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.012422744184732437,
+    "reasons": [],
+    "host": "www.wlyey.cn",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL uses a suspicious domain (.cn) and has a low probability of being legitimate according to the BiLSTM prediction, indicating a high risk of phishing."
+    }
+  },
+  {
+    "url": "https://hata.org.hk/wp-content/65461fbf/",
+    "rule_score": 1,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 1.0,
+    "reasons": [
+      "High URL entropy (4.27)"
+    ],
+    "host": "hata.org.hk",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and a BiLSTM model predicts it as phishing with high confidence (prob=1.00), indicating potential malicious intent."
+    }
+  },
+  {
+    "url": "https://pinkblog.it",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.05926189944148064,
+    "reasons": [],
+    "host": "pinkblog.it",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, which indicates a secure connection, and the domain 'pinkblog.it' does not exhibit common characteristics of phishing sites. The BiLSTM prediction also suggests a low probability of phishing."
+    }
+  },
+  {
+    "url": "https://qrco.de/bfSgm0",
+    "rule_score": 6,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.957561731338501,
+    "reasons": [
+      "High URL entropy (4.15)",
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "qrco.de",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL has high entropy and is listed in the PhishTank blacklist, indicating a strong likelihood of phishing activity."
+    }
+  },
+  {
+    "url": "https://l.ead.me/bfXX44",
+    "rule_score": 5,
+    "bilstm_label": "phishing",
+    "bilstm_prob": 0.9926873445510864,
+    "reasons": [
+      "URL found in PhishTank blacklist"
+    ],
+    "host": "l.ead.me",
+    "scheme": "https",
+    "in_phishtank": true,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Phishing",
+      "summary": "The URL is blacklisted in PhishTank and has a high probability of being phishing according to the BiLSTM prediction."
+    }
+  },
+  {
+    "url": "https://whitbyjetstore.co.uk",
+    "rule_score": 0,
+    "bilstm_label": "legitimate",
+    "bilstm_prob": 0.06920922547578812,
+    "reasons": [],
+    "host": "whitbyjetstore.co.uk",
+    "scheme": "https",
+    "in_phishtank": false,
+    "in_openphish": false,
+    "llm_result": {
+      "verdict": "Likely Safe",
+      "summary": "The URL uses HTTPS, indicating a secure connection, and the domain appears to be legitimate with no obvious signs of phishing. The BiLSTM prediction also supports this assessment with a low probability of phishing."
+    }
+  }
+]
